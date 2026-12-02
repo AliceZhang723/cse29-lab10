@@ -1,4 +1,3 @@
-noodles? hotpot? I want to eat something warm.
-are we go outside to eat or go home a?
+Happy Christmas ~
 
-![](./images/ChrismasTree.png)
+![A Christmas tree](./images/ChrismasTree.png)
