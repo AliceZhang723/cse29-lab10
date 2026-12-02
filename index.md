@@ -1,6 +1,7 @@
 
 Happy Christmas ~
+**Could you give me full credit for my retake exams? hahaha**
+[cse29 home page](https://cse29.site/)
 
-[TP](https://alicezhang723.github.io/cse29-lab10/)
 
 ![A Christmas tree](./images/ChrismasTree.png)
